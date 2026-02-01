@@ -231,3 +231,20 @@ See **[AGENT-SQUAD.md](./AGENT-SQUAD.md)** for a complete guide on building a 10
 | Pepper | Email Marketing |
 | Friday | Developer |
 | Wong | Documentation |
+
+---
+
+## 🌙 Nightly Learning Loop
+
+See **[NIGHTLY-LEARNING-LOOP.md](./NIGHTLY-LEARNING-LOOP.md)** for setting up autonomous overnight work.
+
+**The Two-Part Loop:**
+1. **10:30 PM** — Compound Review: Extract learnings from day's work, update AGENTS.md
+2. **11:00 PM** — Auto-Compound: Pick top priority, implement it, create PR
+
+**You wake up to:**
+- Updated AGENTS.md with new patterns learned
+- A draft PR implementing your next priority
+- Full logs of what happened
+
+*"The agent gets smarter every day because it reads its own updated instructions before each run."*
