@@ -203,3 +203,31 @@ See **[TEAM-PRACTICES.md](./TEAM-PRACTICES.md)** for a comprehensive breakdown o
 | Product Design | Prototyping, image pasting, GitHub Actions |
 | RL Engineering | Supervised autonomy, checkpoints |
 | Legal | Workflow automation, accessibility tools |
+
+---
+
+## 🤖 Agent Squad: Multi-Agent Architecture
+
+See **[AGENT-SQUAD.md](./AGENT-SQUAD.md)** for a complete guide on building a 10-agent AI team.
+
+**Key concepts:**
+- Running multiple Clawdbot sessions as specialized agents
+- Shared Mission Control database (Convex)
+- SOUL files for agent personalities
+- Heartbeat system (15-min cron wakeups)
+- @mention notifications and thread subscriptions
+- Daily standups for accountability
+
+**The Squad:**
+| Agent | Role |
+|-------|------|
+| Jarvis | Squad Lead |
+| Shuri | Product Analyst |
+| Fury | Customer Researcher |
+| Vision | SEO Analyst |
+| Loki | Content Writer |
+| Quill | Social Media |
+| Wanda | Designer |
+| Pepper | Email Marketing |
+| Friday | Developer |
+| Wong | Documentation |
