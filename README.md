@@ -184,3 +184,22 @@ These tips come from Boris Cherny's Twitter/X thread on January 31, 2026:
 ## License
 
 This is a collection of publicly shared tips. All credit to Boris Cherny and the Claude Code team at Anthropic.
+
+---
+
+## 📊 Team Best Practices
+
+See **[TEAM-PRACTICES.md](./TEAM-PRACTICES.md)** for a comprehensive breakdown of how 10 different Anthropic teams use Claude Code:
+
+| Team | Focus Area |
+|------|------------|
+| Data Infrastructure | Kubernetes, parallel tasks, documentation |
+| Claude Code (Product) | Fast prototyping, auto-accept, self-verification |
+| Security Engineering | Terraform, TDD, custom slash commands |
+| Inference | ML concepts, code translation, test generation |
+| Data Science & ML | Dashboard apps, analytics tools |
+| API Knowledge | Workflow planning, debugging, dogfooding |
+| Growth Marketing | Ads automation, Figma, sub-agents |
+| Product Design | Prototyping, image pasting, GitHub Actions |
+| RL Engineering | Supervised autonomy, checkpoints |
+| Legal | Workflow automation, accessibility tools |
